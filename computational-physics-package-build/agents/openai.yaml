@@ -1,0 +1,4 @@
+interface:
+  display_name: "Computational Physics Homework"
+  short_description: "Build modular computational physics packages."
+  default_prompt: "Use $computational-physics-homework to implement this computational physics assignment as a modular Python package with runnable scripts, plots, outputs, and a short manual."
